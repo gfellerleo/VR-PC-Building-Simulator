@@ -60,5 +60,5 @@ Additional Tips
 Tools and Resources
 
     Project Management: Use a simple tool like Trello to track tasks.
-    Version Control: Use GitHub or another version control system to manage your project files.
+    Version Control: Use GitLab to manage your project files.
     Communication: Use a messaging app like Discord for quick and efficient team communication.
