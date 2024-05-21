@@ -56,7 +56,7 @@ Additional Tips
     Scope Management: Focus on essential features and avoid adding unnecessary complexity.
     Regular Check-Ins: Hold brief, frequent team meetings to stay aligned.
     Documentation: Keep documentation concise but clear to maintain clarity on goals and progress.
-    Testing: test the application without a VR Headset -> https://medium.com/@victormct/create-test-you-vr-projects-without-needing-a-physical-vt-headset-in-unity-ae2545431e0e
+    Testing: Test the application without a VR Headset -> https://medium.com/@victormct/create-test-you-vr-projects-without-needing-a-physical-vt-headset-in-unity-ae2545431e0e
 
 Tools and Resources
 
