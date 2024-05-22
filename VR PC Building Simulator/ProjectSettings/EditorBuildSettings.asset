@@ -8,3 +8,4 @@ EditorBuildSettings:
   m_configObjects:
     Unity.XR.Oculus.Settings: {fileID: 11400000, guid: eabdb2812e69df64c8187513a13750c5, type: 2}
     com.unity.xr.management.loader_settings: {fileID: 11400000, guid: 8bf2990ecea2a184bb88428de8aaba22, type: 2}
+    xr.sdk.mock-hmd.settings: {fileID: 11400000, guid: 56aa2c111cf347341811db9b6c71abd4, type: 2}
