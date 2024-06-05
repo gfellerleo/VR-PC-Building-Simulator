@@ -17,16 +17,16 @@
           "$id": "5",
           "$type": "VRBuilder.Core.StepMetadata, VRBuilder.Core",
           "Position": {
-            "x": 181.0,
-            "y": 2.0
+            "x": 166.0,
+            "y": 3.0
           },
           "StepType": "default",
-          "Guid": "bfed412e-6cdc-4f4f-bc2d-7c7f5113887c"
+          "Guid": "12a8111e-b716-43a4-a77e-289e6d732166"
         },
         "Data": {
           "$id": "6",
           "$type": "VRBuilder.Core.Step+EntityData, VRBuilder.Core",
-          "Name": "Grab WineGlass",
+          "Name": "Step",
           "Description": null,
           "Behaviors": {
             "$id": "7",
@@ -74,9 +74,7 @@
                                 "guids": {
                                   "$id": "19",
                                   "$type": "System.Collections.Generic.List`1[[System.Guid, mscorlib]], mscorlib",
-                                  "$values": [
-                                    "5caa6485-4f52-4e95-b8de-7a63180fa390"
-                                  ]
+                                  "$values": []
                                 }
                               },
                               "GrabbableProperty": null,
@@ -217,7 +215,7 @@
               "$type": "VRBuilder.Core.ChapterMetadata, VRBuilder.Core",
               "LastSelectedStep": null,
               "EntryNodePosition": {
-                "x": 0.0,
+                "x": -1.0,
                 "y": 0.0
               },
               "Guid": "df4ee039-a40a-4dbd-a675-41e574ff2d11"
