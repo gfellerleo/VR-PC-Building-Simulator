@@ -70,6 +70,12 @@ namespace VRBuilder.XRInteraction
             interactionLayers = 1 << teleportLayer.value;
         }
 
+        public void SetPlayerHeight(float height)
+        {
+            // Adjust teleportation area or provider based on player height if needed
+            // Example: teleportationProvider.heightOffset = height;
+        }
+
         private void CheckTeleportationProvider(IXRInteractor interactor)
         {
             if (teleportationProvider != null)

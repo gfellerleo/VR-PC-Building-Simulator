@@ -3,6 +3,7 @@ using UnityEngine.UI;
 using UnityEngine.XR;
 using TMPro;
 using UnityEngine.XR.Management;
+using VRBuilder.XRInteraction;
 
 public class SimpleHeightCalibration : MonoBehaviour
 {
@@ -37,6 +38,13 @@ public class SimpleHeightCalibration : MonoBehaviour
 
             // Update the UI text with the player's height
             heightDisplayText.text = "Player Height: " + playerHeight.ToString("F2") + " meters";
+
+            // Notify TeleportationAreaVRBuilder script of the updated height
+            TeleportationAreaVRBuilder[] teleportAreas = FindObjectsOfType<TeleportationAreaVRBuilder>();
+            foreach (TeleportationAreaVRBuilder teleportArea in teleportAreas)
+            {
+                teleportArea.SetPlayerHeight(playerHeight);
+            }
         }
         else
         {

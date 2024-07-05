@@ -705,7 +705,7 @@
           "$id": "126",
           "$type": "VRBuilder.Core.StepMetadata, VRBuilder.Core",
           "Position": {
-            "x": 599.0,
+            "x": 597.0,
             "y": 300.0
           },
           "StepType": "default",
@@ -932,7 +932,7 @@
               "TabsGroup": {
                 "$id": "166",
                 "$type": "System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib",
-                "selected": 0
+                "selected": 1
               }
             }
           }
@@ -1146,7 +1146,7 @@
               "TabsGroup": {
                 "$id": "203",
                 "$type": "System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib",
-                "selected": 0
+                "selected": 1
               }
             }
           }
@@ -1160,7 +1160,7 @@
           "$type": "VRBuilder.Core.StepMetadata, VRBuilder.Core",
           "Position": {
             "x": 818.0,
-            "y": 490.0
+            "y": 489.0
           },
           "StepType": "default",
           "Guid": "775fc74a-0287-4938-884b-d0df64cbc287"
@@ -1451,7 +1451,7 @@
               "TabsGroup": {
                 "$id": "255",
                 "$type": "System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib",
-                "selected": 0
+                "selected": 1
               }
             }
           }
@@ -1713,7 +1713,7 @@
               "TabsGroup": {
                 "$id": "300",
                 "$type": "System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib",
-                "selected": 0
+                "selected": 1
               }
             }
           }
