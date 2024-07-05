@@ -1,7 +1,7 @@
 # VR PC Building Simulator
 
 
-1. Define the Scope and Objectives
+1. Define the Scope and Objective
 
     Objective: Create a basic but educational VR game about building PCs.
     Key Learning Outcomes: Teach players how to identify PC components and assemble them.
