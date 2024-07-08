@@ -17,7 +17,7 @@
           "$id": "5",
           "$type": "VRBuilder.Core.StepMetadata, VRBuilder.Core",
           "Position": {
-            "x": 239.0,
+            "x": 240.0,
             "y": -12.0
           },
           "StepType": "default",
@@ -261,7 +261,7 @@
               "TabsGroup": {
                 "$id": "48",
                 "$type": "System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib",
-                "selected": 1
+                "selected": 0
               }
             }
           }
@@ -4788,7 +4788,7 @@
               "TabsGroup": {
                 "$id": "827",
                 "$type": "System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib",
-                "selected": 0
+                "selected": 1
               }
             }
           }
