@@ -17,8 +17,8 @@
           "$id": "5",
           "$type": "VRBuilder.Core.StepMetadata, VRBuilder.Core",
           "Position": {
-            "x": 239.0,
-            "y": -12.0
+            "x": -2739.33325,
+            "y": -2473.33325
           },
           "StepType": "default",
           "Guid": "6fa58baf-2395-4b34-a09b-b9c8f8f01696"
@@ -274,8 +274,8 @@
           "$id": "50",
           "$type": "VRBuilder.Core.StepMetadata, VRBuilder.Core",
           "Position": {
-            "x": 370.0,
-            "y": 90.0
+            "x": -2608.66675,
+            "y": -2371.33325
           },
           "StepType": "default",
           "Guid": "3b4a7cb1-c31e-40d4-8797-53cddf0d04b4"
@@ -531,8 +531,8 @@
           "$id": "95",
           "$type": "VRBuilder.Core.StepMetadata, VRBuilder.Core",
           "Position": {
-            "x": 478.0,
-            "y": 199.0
+            "x": -2500.66675,
+            "y": -2262.6665
           },
           "StepType": "default",
           "Guid": "ccf847ff-6db6-4d9a-a8e0-10b1cc4b4635"
@@ -705,8 +705,8 @@
           "$id": "126",
           "$type": "VRBuilder.Core.StepMetadata, VRBuilder.Core",
           "Position": {
-            "x": 597.0,
-            "y": 300.0
+            "x": -2381.33325,
+            "y": -2161.33325
           },
           "StepType": "default",
           "Guid": "6c7c65bc-6cdc-4f0c-9496-1c3d87cecb5a"
@@ -945,8 +945,8 @@
           "$id": "168",
           "$type": "VRBuilder.Core.StepMetadata, VRBuilder.Core",
           "Position": {
-            "x": 695.0,
-            "y": 394.0
+            "x": -2283.33325,
+            "y": -2067.33325
           },
           "StepType": "default",
           "Guid": "0cd763cb-71a5-4aae-be58-b5b08220133e"
@@ -1159,8 +1159,8 @@
           "$id": "205",
           "$type": "VRBuilder.Core.StepMetadata, VRBuilder.Core",
           "Position": {
-            "x": 818.0,
-            "y": 489.0
+            "x": -2160.66675,
+            "y": -1972.66675
           },
           "StepType": "default",
           "Guid": "775fc74a-0287-4938-884b-d0df64cbc287"
@@ -1464,8 +1464,8 @@
           "$id": "257",
           "$type": "VRBuilder.Core.StepMetadata, VRBuilder.Core",
           "Position": {
-            "x": 882.0,
-            "y": 599.0
+            "x": -2096.66675,
+            "y": -1862.66675
           },
           "StepType": "default",
           "Guid": "c9fe5c83-5a17-41c2-ac6d-ec9ea6a62449"
@@ -1726,8 +1726,8 @@
           "$id": "302",
           "$type": "VRBuilder.Core.StepMetadata, VRBuilder.Core",
           "Position": {
-            "x": 971.0,
-            "y": 698.0
+            "x": -2007.33337,
+            "y": -1763.33337
           },
           "StepType": "default",
           "Guid": "66fc5ff7-ef89-48e0-b9b6-deb19f675e28"
@@ -1966,8 +1966,8 @@
           "$id": "344",
           "$type": "VRBuilder.Core.StepMetadata, VRBuilder.Core",
           "Position": {
-            "x": 1033.0,
-            "y": 777.0
+            "x": -1945.33337,
+            "y": -1684.66675
           },
           "StepType": "default",
           "Guid": "c0421b72-0b79-4793-b5f4-455213bade50"
@@ -2180,8 +2180,8 @@
           "$id": "381",
           "$type": "VRBuilder.Core.StepMetadata, VRBuilder.Core",
           "Position": {
-            "x": 1158.0,
-            "y": 872.0
+            "x": -1820.66663,
+            "y": -1589.33337
           },
           "StepType": "default",
           "Guid": "d1b3372b-4567-434b-b4a1-3d68394c4047"
@@ -2615,8 +2615,8 @@
           "$id": "453",
           "$type": "VRBuilder.Core.StepMetadata, VRBuilder.Core",
           "Position": {
-            "x": 1264.0,
-            "y": 962.0
+            "x": -1714.66663,
+            "y": -1499.33337
           },
           "StepType": "default",
           "Guid": "2a2a628b-b5ca-4740-ab86-7ee773facecc"
@@ -2982,8 +2982,8 @@
           "$id": "517",
           "$type": "VRBuilder.Core.StepMetadata, VRBuilder.Core",
           "Position": {
-            "x": 1408.0,
-            "y": 1071.0
+            "x": -437.333344,
+            "y": -6.666667
           },
           "StepType": "default",
           "Guid": "93f98416-949c-4155-beb5-35b116b61031"
@@ -5152,8 +5152,8 @@
               "$type": "VRBuilder.Core.ChapterMetadata, VRBuilder.Core",
               "LastSelectedStep": null,
               "EntryNodePosition": {
-                "x": -149.0,
-                "y": -33.0
+                "x": -3127.33325,
+                "y": -2494.6665
               },
               "Guid": "6706d473-83d4-459c-a854-ff3e7d654c3c"
             },
