@@ -1428,7 +1428,19 @@ MonoBehaviour:
   lockOnParentObjectLock: 1
   objectAttached:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 11500000, guid: 359e8ff2b02b280428ce48ced0cecd71, type: 3}
+        m_TargetAssemblyTypeName: 
+        m_MethodName: 
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: 
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
   objectDetached:
     m_PersistentCalls:
       m_Calls: []
@@ -18354,6 +18366,7 @@ GameObject:
   - component: {fileID: 1276880092}
   - component: {fileID: 1276880094}
   - component: {fileID: 1276880093}
+  - component: {fileID: 1276880095}
   m_Layer: 5
   m_Name: Checklist
   m_TagString: Untagged
@@ -18377,7 +18390,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -1250, y: 641.1395}
+  m_AnchoredPosition: {x: -1250, y: 559}
   m_SizeDelta: {x: 900, y: 550}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &1276880092
@@ -18408,9 +18421,9 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "     \n\tChecklist\n\t\n\t1. PC Case\t\t\u2610\n\n\t2. Motherboard\t\t\u2610\n\n\t3.
-    CPU\t\t\t\u2610\n\n\t4. RAM\t\t\t\u2610\n\n\t5. CPU Cooler\t\t\u2610\n\n\t6.
-    Case Fan\t\t\u2610\n\n\t7. PSU\t\t\t\u2610"
+  m_text: "\tChecklist\n\n\t1. Motherboard\t\t\u2610\n\n\t2. CPU\t\t\t\u2610\n\n\t3.
+    RAM\t\t\t\u2610\n\n\t4. CPU Cooler\t\t\u2610\n\n\t5. Case Fan\t\t\u2610\n\n\t6.
+    PSU\t\t\t\u2610\n\n\t7. GPU\t\t\t\u2610\n\n\t8. Cables\t\t\t\u2610"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -18521,6 +18534,19 @@ MeshRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!114 &1276880095
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1276880089}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 359e8ff2b02b280428ce48ced0cecd71, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_MyText: {fileID: 0}
 --- !u!1 &1281003175
 GameObject:
   m_ObjectHideFlags: 0
