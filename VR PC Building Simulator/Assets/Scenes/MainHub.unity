@@ -155,7 +155,7 @@ RectTransform:
   m_Father: {fileID: 1348819175}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
+  m_AnchorMax: {x: 0, y: 1}
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 20, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
@@ -1265,6 +1265,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1373740744}
     m_Modifications:
+    - target: {fileID: -8405974350438728278, guid: dc81545356a73be4f8d011f40d7c5c89, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1235327086941794069, guid: dc81545356a73be4f8d011f40d7c5c89, type: 3}
       propertyPath: m_LocalPosition.x
       value: 3.878705
@@ -5121,6 +5125,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1373740744}
     m_Modifications:
+    - target: {fileID: -78746863759887469, guid: ec7cff7c0c269c14387c8b8bfe5b90b4, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 6110508208495421849, guid: ec7cff7c0c269c14387c8b8bfe5b90b4, type: 3}
       propertyPath: m_Name
       value: jarst_processor_11
@@ -6794,6 +6802,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1373740744}
     m_Modifications:
+    - target: {fileID: 119953646825511433, guid: add122f6014906c4b865a0f419692995, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 2630325580919297312, guid: add122f6014906c4b865a0f419692995, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -10159,21 +10171,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ff3eab417e01dc540a5263f10009a725, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  head: {fileID: 0}
+  head: {fileID: 979329892}
   SpawnDistance: 2
   menu: {fileID: 1036887135}
-  showButton:
-    m_UseReference: 1
-    m_Action:
-      m_Name: Show Button
-      m_Type: 0
-      m_ExpectedControlType: 
-      m_Id: 6bfd280f-ae32-4119-86aa-69b8d6b01290
-      m_Processors: 
-      m_Interactions: 
-      m_SingletonActionBindings: []
-      m_Flags: 0
-    m_Reference: {fileID: 165773096330077942, guid: c348712bda248c246b8c49b3db54643f, type: 3}
 --- !u!4 &607917683
 Transform:
   m_ObjectHideFlags: 0
@@ -15585,6 +15585,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1373740744}
     m_Modifications:
+    - target: {fileID: 2381684131807854006, guid: f9cb5b70a2314fd4c8b283ee8027c47b, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 6226253425638844041, guid: f9cb5b70a2314fd4c8b283ee8027c47b, type: 3}
       propertyPath: m_Name
       value: jarst_cooling_unit_2
@@ -15681,6 +15685,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1373740744}
     m_Modifications:
+    - target: {fileID: -7830318342543513602, guid: 135a45a7e899378419fc34aa14a014b2, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 5864444032199011908, guid: 135a45a7e899378419fc34aa14a014b2, type: 3}
       propertyPath: m_Name
       value: jarst_hard_disk
@@ -16356,7 +16364,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!114 &1036887136
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -19044,6 +19052,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 359e8ff2b02b280428ce48ced0cecd71, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  motherboardSnapZone: {fileID: 0}
+  processorSnapZone: {fileID: 0}
+  ramSnapZone: {fileID: 0}
+  coolingUnitSnapZone: {fileID: 0}
+  powerSupplySnapZone: {fileID: 0}
+  hardDiskSnapZone: {fileID: 0}
+  graphicsCardSnapZone: {fileID: 0}
   m_MyText: {fileID: 0}
 --- !u!1 &1281003175
 GameObject:
@@ -21202,6 +21217,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1373740744}
     m_Modifications:
+    - target: {fileID: -620038184819904461, guid: 9f41a8e7513d292418b95c4cb3b7b719, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 410585203082696977, guid: 9f41a8e7513d292418b95c4cb3b7b719, type: 3}
       propertyPath: m_Name
       value: jarst_processor_4
@@ -21563,6 +21582,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1373740744}
     m_Modifications:
+    - target: {fileID: -7830318342543513602, guid: 135a45a7e899378419fc34aa14a014b2, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 5864444032199011908, guid: 135a45a7e899378419fc34aa14a014b2, type: 3}
       propertyPath: m_Name
       value: jarst_hard_disk (1)
@@ -24742,7 +24765,7 @@ Transform:
   m_GameObject: {fileID: 1665923474}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0.7066274, z: -0, w: 0.7075859}
-  m_LocalPosition: {x: -5.939, y: 0.339, z: -4.861}
+  m_LocalPosition: {x: -5.939, y: -0.073, z: -4.861}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -25954,6 +25977,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1373740744}
     m_Modifications:
+    - target: {fileID: -8405974350438728278, guid: dc81545356a73be4f8d011f40d7c5c89, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1235327086941794069, guid: dc81545356a73be4f8d011f40d7c5c89, type: 3}
       propertyPath: m_LocalPosition.x
       value: 3.7880697
@@ -32348,7 +32375,7 @@ RectTransform:
   m_Father: {fileID: 302589575}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
+  m_AnchorMax: {x: 0, y: 1}
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 10, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
