@@ -53,8 +53,7 @@
 
 ## VR PC Building Simulator HOWTO
 
-Firstly, you will start by selecting your preferred game mode: tutorial or sandbox.
-
+First select your preferred game mode: tutorial or sandbox.
 In both modes, you will navigate the environment using teleportation and pick up parts with either your left or right hand. There is also quick turning enabled by using the joysticks on your controller. You can access the menu and checklist by pressing the B button.
 
 ### Tutorial Mode
