@@ -51,15 +51,13 @@
     Final Testing: Thoroughly test the game for any remaining bugs and ensure all educational objectives are met.
     Launch on Steam: If ready, prepare for launch on Steam or consider showcasing the game in a uni exhibition.
 
-Additional Tips
+## VR PC Building Simulator HOWTO
 
-    Scope Management: Focus on essential features and avoid adding unnecessary complexity.
-    Regular Check-Ins: Hold brief, frequent team meetings to stay aligned.
-    Documentation: Keep documentation concise but clear to maintain clarity on goals and progress.
-    Testing: Test the application without a VR Headset -> https://medium.com/@victormct/create-test-you-vr-projects-without-needing-a-physical-vt-headset-in-unity-ae2545431e0e
+First select your preferred game mode: tutorial or sandbox.
+In both modes, you will navigate the environment using teleportation and pick up parts with either your left or right hand. There is also quick turning enabled by using the joysticks on your controller. You can access the menu and checklist by pressing the B button.
 
-Tools and Resources
+### Tutorial Mode
+In Tutorial mode, you will follow step-by-step instructions provided by a voice guide. Each part must be placed in a designated zone, ensuring you complete your first PC build successfully by adhering to the guided instructions.
 
-    Project Management: Use a simple tool like Trello to track tasks.
-    Version Control: Use GitLab to manage your project files.
-    Communication: Use a messaging app like Discord for quick and efficient team communication.
+### Sandbox Mode
+In Sandbox mode, there are no voice instructions. The checklist is your only guideline, giving you the freedom to place any part at any time. However, you must ensure you include all necessary parts in your build: missing any part will result in a failed build.
