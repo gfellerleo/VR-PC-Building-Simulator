@@ -5360,6 +5360,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1373740744}
     m_Modifications:
+    - target: {fileID: 4785640223898930368, guid: 78b23870292824246ae98fa62cfe0570, type: 3}
+      propertyPath: m_PlayAutomatically
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 5796307547023671988, guid: 78b23870292824246ae98fa62cfe0570, type: 3}
       propertyPath: m_Name
       value: jarst_cooler_2 (1)
@@ -8285,6 +8289,10 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 4395001625575683, guid: 9857edb4ac913d44c99ec3abce99d092, type: 3}
       propertyPath: m_StaticEditorFlags
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5433944166841462400, guid: 9857edb4ac913d44c99ec3abce99d092, type: 3}
+      propertyPath: m_PlayAutomatically
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5924611393776417358, guid: 9857edb4ac913d44c99ec3abce99d092, type: 3}
@@ -14408,6 +14416,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1373740744}
     m_Modifications:
+    - target: {fileID: 4785640223898930368, guid: 78b23870292824246ae98fa62cfe0570, type: 3}
+      propertyPath: m_PlayAutomatically
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 5796307547023671988, guid: 78b23870292824246ae98fa62cfe0570, type: 3}
       propertyPath: m_Name
       value: jarst_cooler_2
@@ -17070,6 +17082,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1373740744}
     m_Modifications:
+    - target: {fileID: 4785640223898930368, guid: 78b23870292824246ae98fa62cfe0570, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4785640223898930368, guid: 78b23870292824246ae98fa62cfe0570, type: 3}
+      propertyPath: m_PlayAutomatically
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 5796307547023671988, guid: 78b23870292824246ae98fa62cfe0570, type: 3}
       propertyPath: m_Name
       value: jarst_cooler_2 (3)
@@ -20993,6 +21013,10 @@ PrefabInstance:
       propertyPath: m_StaticEditorFlags
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5433944166841462400, guid: 9857edb4ac913d44c99ec3abce99d092, type: 3}
+      propertyPath: m_PlayAutomatically
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 5924611393776417358, guid: 9857edb4ac913d44c99ec3abce99d092, type: 3}
       propertyPath: m_LocalPosition.x
       value: 3.761674
@@ -23878,13 +23902,25 @@ PrefabInstance:
       propertyPath: m_Enabled
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 3305809358808861973, guid: 2f326b9d8e233844486fb12dc7c5bafb, type: 3}
+      propertyPath: m_PlayAutomatically
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 4024987426550070734, guid: 2f326b9d8e233844486fb12dc7c5bafb, type: 3}
       propertyPath: m_Enabled
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 4024987426550070734, guid: 2f326b9d8e233844486fb12dc7c5bafb, type: 3}
+      propertyPath: m_PlayAutomatically
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 5637948757325949273, guid: 2f326b9d8e233844486fb12dc7c5bafb, type: 3}
       propertyPath: m_Enabled
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5637948757325949273, guid: 2f326b9d8e233844486fb12dc7c5bafb, type: 3}
+      propertyPath: m_PlayAutomatically
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6626580730073569169, guid: 2f326b9d8e233844486fb12dc7c5bafb, type: 3}
       propertyPath: m_Convex
@@ -27962,6 +27998,7 @@ MonoBehaviour:
   monitorScreen: {fileID: 758775293}
   biosVideoClip: {fileID: 32900000, guid: f1fa3d110a85a404eb26cf241cce6bd0, type: 3}
   smokePrefab: {fileID: 577954814}
+  fanAnimations: []
 --- !u!4 &1751346848
 Transform:
   m_ObjectHideFlags: 0
@@ -33494,6 +33531,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1373740744}
     m_Modifications:
+    - target: {fileID: 4785640223898930368, guid: 78b23870292824246ae98fa62cfe0570, type: 3}
+      propertyPath: m_PlayAutomatically
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 5796307547023671988, guid: 78b23870292824246ae98fa62cfe0570, type: 3}
       propertyPath: m_Name
       value: jarst_cooler_2 (2)

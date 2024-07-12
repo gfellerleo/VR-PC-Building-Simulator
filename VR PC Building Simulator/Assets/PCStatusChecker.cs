@@ -20,12 +20,14 @@ public class PCStatusChecker : MonoBehaviour
     public VideoClip biosVideoClip; // The preloaded BIOS video clip
     public GameObject smokePrefab; // Reference to the smoke VFX prefab
 
+    public List<Animation> fanAnimations; // List of all fan animations
+
     private VideoPlayer videoPlayer;
     private Material monitorMaterial;
+    private ParticleSystem smokeParticleSystem;
 
     private bool buttonWasPressed = false;
     private UnityEngine.XR.InputDevice leftController;
-    private ParticleSystem smokeParticleSystem;
 
     void Start()
     {
@@ -58,6 +60,9 @@ public class PCStatusChecker : MonoBehaviour
             smokeParticleSystem = smokePrefab.GetComponent<ParticleSystem>();
             smokeParticleSystem.Stop(); // Ensure the smoke particle system is stopped initially
         }
+
+        // Disable all fan animations initially
+        SetFanAnimationsEnabled(false);
     }
 
     void Update()
@@ -100,10 +105,12 @@ public class PCStatusChecker : MonoBehaviour
             IsPartInserted(cableSnapZone)) // Check for the cable snap zone
         {
             ShowBIOS();
+            SetFanAnimationsEnabled(true);
         }
         else
         {
             EmitSmoke();
+            SetFanAnimationsEnabled(false);
         }
     }
 
@@ -136,6 +143,24 @@ public class PCStatusChecker : MonoBehaviour
         else
         {
             Debug.LogWarning("Smoke prefab is not assigned or the particle system is not found.");
+        }
+    }
+
+    private void SetFanAnimationsEnabled(bool enabled)
+    {
+        foreach (var animation in fanAnimations)
+        {
+            if (animation != null)
+            {
+                if (enabled)
+                {
+                    animation.Play("CINEMA_4D_Main");
+                }
+                else
+                {
+                    animation.Stop("CINEMA_4D_Main");
+                }
+            }
         }
     }
 }
