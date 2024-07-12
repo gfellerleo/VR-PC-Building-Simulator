@@ -18,12 +18,14 @@ public class PCStatusChecker : MonoBehaviour
 
     public GameObject monitorScreen; // The plane representing the monitor screen
     public VideoClip biosVideoClip; // The preloaded BIOS video clip
+    public GameObject smokePrefab; // Reference to the smoke VFX prefab
 
     private VideoPlayer videoPlayer;
     private Material monitorMaterial;
 
     private bool buttonWasPressed = false;
     private UnityEngine.XR.InputDevice leftController;
+    private ParticleSystem smokeParticleSystem;
 
     void Start()
     {
@@ -48,6 +50,13 @@ public class PCStatusChecker : MonoBehaviour
         if (devices.Count > 0)
         {
             leftController = devices[0];
+        }
+
+        // Find the smoke particle system component in the smoke prefab
+        if (smokePrefab != null)
+        {
+            smokeParticleSystem = smokePrefab.GetComponent<ParticleSystem>();
+            smokeParticleSystem.Stop(); // Ensure the smoke particle system is stopped initially
         }
     }
 
@@ -92,6 +101,10 @@ public class PCStatusChecker : MonoBehaviour
         {
             ShowBIOS();
         }
+        else
+        {
+            EmitSmoke();
+        }
     }
 
     private bool IsPartInserted(SnapZoneProperty snapZone)
@@ -105,5 +118,24 @@ public class PCStatusChecker : MonoBehaviour
         videoPlayer.enabled = true;
         videoPlayer.clip = biosVideoClip;
         videoPlayer.Play();
+
+        // Stop the smoke particle system if it's running
+        if (smokeParticleSystem != null && smokeParticleSystem.isPlaying)
+        {
+            smokeParticleSystem.Stop();
+        }
+    }
+
+    private void EmitSmoke()
+    {
+        // Play the smoke particle system
+        if (smokeParticleSystem != null && !smokeParticleSystem.isPlaying)
+        {
+            smokeParticleSystem.Play();
+        }
+        else
+        {
+            Debug.LogWarning("Smoke prefab is not assigned or the particle system is not found.");
+        }
     }
 }

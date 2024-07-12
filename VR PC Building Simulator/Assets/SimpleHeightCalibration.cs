@@ -1,54 +1,93 @@
 using UnityEngine;
-using UnityEngine.UI;
 using UnityEngine.XR;
+using UnityEngine.XR.Interaction.Toolkit;
+using UnityEngine.UI;
 using TMPro;
 using UnityEngine.XR.Management;
-using VRBuilder.XRInteraction;
 
-public class SimpleHeightCalibration : MonoBehaviour
+public class UserHeightCalibration : MonoBehaviour
 {
-    public Button calibrateButton; // Button to trigger calibration
-    public TMP_Text heightDisplayText; // Text to display the player's height
-    public Transform xrRig; // The XR Rig or XR Origin
-    private float playerHeight;
-    private XRInputSubsystem xrInputSubsystem;
+    [SerializeField] private Button calibrateButton;
+    [SerializeField] private TextMeshProUGUI heightText;
+
+    private bool isCalibrating = false;
+    private float initialHeadsetYPosition;
+    private XRLoader xrLoader;
+    private float worldScale = 0.7f; // Assuming the world is scaled to 0.7
 
     void Start()
     {
-        calibrateButton.onClick.AddListener(CalibrateHeight);
-        xrInputSubsystem = XRGeneralSettings.Instance.Manager.activeLoader.GetLoadedSubsystem<XRInputSubsystem>();
+        // Hook up the button click event
+        calibrateButton.onClick.AddListener(OnCalibrateButtonClick);
+
+        // Get the XR loader (assuming XR Plugin Management is used)
+        xrLoader = XRGeneralSettings.Instance.Manager.activeLoader;
     }
 
-    void CalibrateHeight()
+    void Update()
     {
-        // Recenter the XR device
-        xrInputSubsystem.TryRecenter();
-
-        // Get the headset's local position in the XR space
-        InputDevice headDevice = InputDevices.GetDeviceAtXRNode(XRNode.Head);
-        Vector3 headsetPosition;
-        if (headDevice.TryGetFeatureValue(CommonUsages.devicePosition, out headsetPosition))
+        if (isCalibrating)
         {
-            playerHeight = headsetPosition.y;
+            CalibrateHeight();
+        }
+    }
 
-            // Adjust the XR Rig's position
-            Vector3 rigPosition = xrRig.position;
-            rigPosition.y = playerHeight;
-            xrRig.position = rigPosition;
+    private void OnCalibrateButtonClick()
+    {
+        if (!isCalibrating)
+        {
+            StartCalibration();
+        }
+        else
+        {
+            CancelCalibration();
+        }
+    }
 
-            // Update the UI text with the player's height
-            heightDisplayText.text = "Player Height: " + playerHeight.ToString("F2") + " meters";
+    private void StartCalibration()
+    {
+        isCalibrating = true;
+        initialHeadsetYPosition = Camera.main.transform.position.y;
+        heightText.text = "Calibrating...";
+    }
 
-            // Notify TeleportationAreaVRBuilder script of the updated height
-            TeleportationAreaVRBuilder[] teleportAreas = FindObjectsOfType<TeleportationAreaVRBuilder>();
-            foreach (TeleportationAreaVRBuilder teleportArea in teleportAreas)
+    private void CalibrateHeight()
+    {
+        // Calculate the height difference since start calibration
+        float currentHeadsetYPosition = Camera.main.transform.position.y;
+        float heightDifference = (currentHeadsetYPosition - initialHeadsetYPosition) * worldScale;
+
+        // Update the UI text to show the calibrated height
+        heightText.text = $"Calibrated Height: {heightDifference:F2} meters";
+
+        // Perform the XR-specific calibration (adjust as per your XR SDK)
+        PerformXRHeightCalibration(heightDifference);
+    }
+
+    private void CancelCalibration()
+    {
+        isCalibrating = false;
+        heightText.text = "Height Calibration Canceled";
+    }
+
+    private void PerformXRHeightCalibration(float heightDifference)
+    {
+        if (xrLoader != null)
+        {
+            XRInputSubsystem inputSubsystem = xrLoader.GetLoadedSubsystem<XRInputSubsystem>();
+            if (inputSubsystem != null)
             {
-                teleportArea.SetPlayerHeight(playerHeight);
+                // Adjust the tracking origin by the height difference
+                inputSubsystem.TrySetTrackingOriginMode(TrackingOriginModeFlags.Device);
+            }
+            else
+            {
+                Debug.LogWarning("XR Input Subsystem is not available.");
             }
         }
         else
         {
-            Debug.LogWarning("Could not get headset position.");
+            Debug.LogWarning("XR Loader is not available.");
         }
     }
 }
