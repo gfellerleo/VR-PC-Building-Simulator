@@ -133,18 +133,30 @@ public class PCStatusChecker : MonoBehaviour
         }
     }
 
-    private void EmitSmoke()
+private void EmitSmoke()
+{
+    // Play the smoke particle system
+    if (smokeParticleSystem != null && !smokeParticleSystem.isPlaying)
     {
-        // Play the smoke particle system
-        if (smokeParticleSystem != null && !smokeParticleSystem.isPlaying)
+        smokeParticleSystem.Play();
+        
+        // Play the associated audio clip
+        AudioSource smokeAudioSource = smokePrefab.GetComponent<AudioSource>();
+        if (smokeAudioSource != null && smokeAudioSource.clip != null)
         {
-            smokeParticleSystem.Play();
+            smokeAudioSource.PlayOneShot(smokeAudioSource.clip);
         }
         else
         {
-            Debug.LogWarning("Smoke prefab is not assigned or the particle system is not found.");
+            Debug.LogWarning("Smoke audio clip is missing or AudioSource component is not found on smokePrefab.");
         }
     }
+    else
+    {
+        Debug.LogWarning("Smoke prefab is not assigned or the particle system is not found.");
+    }
+}
+
 
     private void SetFanAnimationsEnabled(bool enabled)
     {
