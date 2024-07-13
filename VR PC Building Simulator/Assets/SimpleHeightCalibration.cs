@@ -1,93 +1,54 @@
 using UnityEngine;
 using UnityEngine.XR;
-using UnityEngine.XR.Interaction.Toolkit;
 using UnityEngine.UI;
 using TMPro;
-using UnityEngine.XR.Management;
 
-public class UserHeightCalibration : MonoBehaviour
+public class VRHeightCalibration : MonoBehaviour
 {
-    [SerializeField] private Button calibrateButton;
-    [SerializeField] private TextMeshProUGUI heightText;
+    [SerializeField] private float worldScale = 0.7f; // Adjust this to match your world scale
+    [SerializeField] private TMP_Text calibrationText; // Reference to the TextMeshPro text field
+    [SerializeField] private Button calibrationButton; // Reference to the Unity UI button
 
-    private bool isCalibrating = false;
-    private float initialHeadsetYPosition;
-    private XRLoader xrLoader;
-    private float worldScale = 0.7f; // Assuming the world is scaled to 0.7
+    private bool isCalibrated = false;
 
-    void Start()
+    private void Start()
     {
         // Hook up the button click event
-        calibrateButton.onClick.AddListener(OnCalibrateButtonClick);
-
-        // Get the XR loader (assuming XR Plugin Management is used)
-        xrLoader = XRGeneralSettings.Instance.Manager.activeLoader;
-    }
-
-    void Update()
-    {
-        if (isCalibrating)
-        {
-            CalibrateHeight();
-        }
-    }
-
-    private void OnCalibrateButtonClick()
-    {
-        if (!isCalibrating)
-        {
-            StartCalibration();
-        }
-        else
-        {
-            CancelCalibration();
-        }
-    }
-
-    private void StartCalibration()
-    {
-        isCalibrating = true;
-        initialHeadsetYPosition = Camera.main.transform.position.y;
-        heightText.text = "Calibrating...";
+        calibrationButton.onClick.AddListener(CalibrateHeight);
     }
 
     private void CalibrateHeight()
     {
-        // Calculate the height difference since start calibration
-        float currentHeadsetYPosition = Camera.main.transform.position.y;
-        float heightDifference = (currentHeadsetYPosition - initialHeadsetYPosition) * worldScale;
-
-        // Update the UI text to show the calibrated height
-        heightText.text = $"Calibrated Height: {heightDifference:F2} meters";
-
-        // Perform the XR-specific calibration (adjust as per your XR SDK)
-        PerformXRHeightCalibration(heightDifference);
-    }
-
-    private void CancelCalibration()
-    {
-        isCalibrating = false;
-        heightText.text = "Height Calibration Canceled";
-    }
-
-    private void PerformXRHeightCalibration(float heightDifference)
-    {
-        if (xrLoader != null)
+        if (!isCalibrated)
         {
-            XRInputSubsystem inputSubsystem = xrLoader.GetLoadedSubsystem<XRInputSubsystem>();
-            if (inputSubsystem != null)
+            // Get the XRNode State for the Head
+            InputDevice device = InputDevices.GetDeviceAtXRNode(XRNode.Head);
+            Vector3 headsetPosition;
+            if (device.TryGetFeatureValue(CommonUsages.devicePosition, out headsetPosition))
             {
-                // Adjust the tracking origin by the height difference
-                inputSubsystem.TrySetTrackingOriginMode(TrackingOriginModeFlags.Device);
+                // Adjust the height based on the headset's position
+                float calibratedHeight = headsetPosition.y * worldScale;
+
+                // Apply the calibrated height to the player or camera rig
+                // For example, if your player/camera rig is a child of this GameObject:
+                transform.position = new Vector3(transform.position.x, calibratedHeight, transform.position.z);
+
+                // Update UI text
+                calibrationText.text = "Height calibrated";
+
+                // Mark as calibrated
+                isCalibrated = true;
             }
             else
             {
-                Debug.LogWarning("XR Input Subsystem is not available.");
+                Debug.LogWarning("Failed to get headset position.");
             }
         }
-        else
-        {
-            Debug.LogWarning("XR Loader is not available.");
-        }
+    }
+
+    private void OnDestroy()
+    {
+        // Clean up event listeners
+        calibrationButton.onClick.RemoveListener(CalibrateHeight);
     }
 }
