@@ -30994,7 +30994,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   runtimeConfigurationName: VRBuilder.Core.Configuration.DefaultRuntimeConfiguration,
     VRBuilder.Core, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
-  selectedProcessStreamingAssetsPath: Processes/Build PC - Tutorial/Build PC - Tutorial.json
+  selectedProcessStreamingAssetsPath: Processes/Build PC - Sandbox/Build PC - Sandbox.json
   processStringLocalizationTable: 
 --- !u!4 &1872195937
 Transform:
