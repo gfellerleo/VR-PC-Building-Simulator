@@ -23284,15 +23284,15 @@ MonoBehaviour:
       m_Image: {fileID: 0}
     - m_Text: CPU
       m_Image: {fileID: 0}
+    - m_Text: GPU
+      m_Image: {fileID: 0}
     - m_Text: RAM
+      m_Image: {fileID: 0}
+    - m_Text: PSU
       m_Image: {fileID: 0}
     - m_Text: CPU Cooler
       m_Image: {fileID: 0}
     - m_Text: Case Fan
-      m_Image: {fileID: 0}
-    - m_Text: PSU
-      m_Image: {fileID: 0}
-    - m_Text: GPU
       m_Image: {fileID: 0}
     - m_Text: Cables
       m_Image: {fileID: 0}
