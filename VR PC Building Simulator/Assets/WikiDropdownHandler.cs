@@ -9,6 +9,8 @@ public class WikiDropdownHandler : MonoBehaviour
     public TMP_Text displayText;  // Reference to the TMP_Text
     public Image imageComponent1; // Reference to the first Image component
     public Image imageComponent2; // Reference to the second Image component
+    public Button ttsButton;      // Reference to the TTS Button
+    public AudioSource audioSource; // Reference to the AudioSource component
 
     // Array of texts corresponding to each dropdown option
     private string[] texts = new string[]
@@ -29,10 +31,14 @@ public class WikiDropdownHandler : MonoBehaviour
     public Sprite[] imageSprites1;
     public Sprite[] imageSprites2;
 
+    // Array of audio clips corresponding to each dropdown option
+    public AudioClip[] audioClips;
+
     void Start()
     {
         // Add a listener for when the value of the dropdown changes
         dropdown.onValueChanged.AddListener(DropdownValueChanged);
+        ttsButton.onClick.AddListener(PlayAudio); // Add listener for the TTS button
 
         // Set the initial text and images based on the default dropdown selection
         if (dropdown.options.Count > 0)
@@ -58,6 +64,16 @@ public class WikiDropdownHandler : MonoBehaviour
         {
             imageComponent1.sprite = imageSprites1[index];
             imageComponent2.sprite = imageSprites2[index];
+        }
+    }
+
+    void PlayAudio()
+    {
+        int index = dropdown.value;
+        if (index < audioClips.Length)
+        {
+            audioSource.clip = audioClips[index];
+            audioSource.Play();
         }
     }
 }
