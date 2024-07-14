@@ -6,8 +6,14 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/Scenes/MainHub.unity
+    path: Assets/Scenes/StartMenu.unity
+    guid: 32c45c24c72b7044d8149e6f3382384e
+  - enabled: 1
+    path: Assets/Scenes/MainHubTutorial.unity
     guid: 2a8cb5f2fc3a7244999aa20e902733e4
+  - enabled: 1
+    path: Assets/Scenes/MainHubSandbox.unity
+    guid: 9af2a15412db8d94db477273378664ba
   m_configObjects:
     Unity.XR.Oculus.Settings: {fileID: 11400000, guid: eabdb2812e69df64c8187513a13750c5, type: 2}
     com.unity.addressableassets: {fileID: 11400000, guid: ac02faf507aff9a46b0bc4c737a4f87b, type: 2}
