@@ -1,12 +1,15 @@
 using UnityEngine;
 using UnityEngine.UI;
 using UnityEngine.XR.Interaction.Toolkit;
-using TMPro; // Import the TextMeshPro namespace
+using VRBuilder.XRInteraction;
+using TMPro;
 
 public class WikiDropdownHandler : MonoBehaviour
 {
     public TMP_Dropdown dropdown; // Reference to the TMP_Dropdown
     public TMP_Text displayText;  // Reference to the TMP_Text
+    public Image imageComponent1; // Reference to the first Image component
+    public Image imageComponent2; // Reference to the second Image component
 
     // Array of texts corresponding to each dropdown option
     private string[] texts = new string[]
@@ -22,24 +25,61 @@ public class WikiDropdownHandler : MonoBehaviour
         // Add more texts as needed
     };
 
+    // Paths to the images in the Resources folder
+    private string[] imagePaths1 = new string[]
+    {
+        "PicturesForWiki/rsz_3pexels-waterhouse-3665443",
+        "PicturesForWiki/rsz_1pexels-athena-2582935",
+        "PicturesForWiki/rsz_1pexels-tr-n-chinh-587690133-20391484",
+        "PicturesForWiki/rsz_1pexels-tanasovich-2588757",
+        "PicturesForWiki/rsz_vecteezy_black-850w-power-supply-unit-with-cables-and-switch-i-o-for_2221760",
+        "PicturesForWiki/rsz_2pexels-zeleboba-15860738",
+        "PicturesForWiki/rsz_1pexels-fox-58267-15685975",
+        "PicturesForWiki/rsz_1pexels-cottonbro-6804098"
+        
+    };
+
+    private string[] imagePaths2 = new string[]
+    {
+        "PicturesForWiki/rsz_2pexels-mikhail-nilov-9242928", 
+        "PicturesForWiki/rsz_pexels-pixabay-40879",
+        "PicturesForWiki/rsz_1pexels-nanadua11-8622912,
+        "PicturesForWiki/rsz_1pexels-athena-2582928",
+        "PicturesForWiki/rsz_1vecteezy_500w-power-supply-unit-with-cables-and-switch-i-o-for-pc_2221753",
+        "PicturesForWiki/rsz_2pexels-myleskuo-2399840",
+        "PicturesForWiki/rsz_pexels-gelver-redfield-188363-593093",
+        "PicturesForWiki/rsz_12pexels-cottonbro-6804585"
+    };
+
     void Start()
     {
         // Add a listener for when the value of the dropdown changes
         dropdown.onValueChanged.AddListener(DropdownValueChanged);
-        
-        // Set the initial text based on the default dropdown selection
+
+        // Set the initial text and images based on the default dropdown selection
         if (dropdown.options.Count > 0)
         {
             displayText.text = texts[dropdown.value];
+            UpdateImages(dropdown.value);
         }
     }
 
     void DropdownValueChanged(int index)
     {
-        // Update the displayText based on the dropdown selection
+        // Update the displayText and images based on the dropdown selection
         if (index < texts.Length)
         {
             displayText.text = texts[index];
+            UpdateImages(index);
+        }
+    }
+
+    void UpdateImages(int index)
+    {
+        if (index < imagePaths1.Length && index < imagePaths2.Length)
+        {
+            imageComponent1.sprite = Resources.Load<Sprite>(imagePaths1[index]);
+            imageComponent2.sprite = Resources.Load<Sprite>(imagePaths2[index]);
         }
     }
 }
