@@ -48,6 +48,8 @@ public class ReturningButtonParts : MonoBehaviour
     private Dictionary<Transform, Quaternion> originalRotations = new Dictionary<Transform, Quaternion>();
     private Dictionary<Transform, bool> partInstalled = new Dictionary<Transform, bool>();
 
+    private bool buttonPressed = false;
+
     void Start()
     {
         // Initialize original positions, rotations, and installation status
@@ -70,7 +72,7 @@ public class ReturningButtonParts : MonoBehaviour
         // Add listener to the reset button
         if (resetButton != null)
         {
-            resetButton.onClick.AddListener(ResetParts);
+            resetButton.onClick.AddListener(OnResetButtonClicked);
         }
         else
         {
@@ -94,6 +96,11 @@ public class ReturningButtonParts : MonoBehaviour
         {
             partInstalled[part] = true;
         }
+    }
+
+    public void OnResetButtonClicked()
+    {
+        ResetParts();
     }
 
     public void ResetParts()
